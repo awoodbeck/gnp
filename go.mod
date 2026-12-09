@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/awoodbeck/caddy-restrict-prefix v1.0.5
 	github.com/awoodbeck/caddy-toml-adapter v1.0.5
-	github.com/awoodbeck/gnp/ch14/feed v0.0.0-20261208212820-43340dc368ca
+	github.com/awoodbeck/gnp/ch14/feed v0.0.0-20261209035734-f86b6d86a3d2
 	github.com/aws/aws-lambda-go v1.55.1
 	github.com/caddyserver/caddy/v2 v2.11.9
 	github.com/go-kit/kit v0.13.0
@@ -15,7 +15,7 @@ require (
 	go.uber.org/zap v1.28.0
 	golang.org/x/net v0.64.0
 	golang.org/x/sys v0.50.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.85.1
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/fsnotify.v1 v1.4.7
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1

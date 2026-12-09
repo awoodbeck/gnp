@@ -73,6 +73,8 @@ github.com/awoodbeck/gnp/ch14/feed v0.0.0-20261112144334-9c3d47188e57 h1:uMqT1Li
 github.com/awoodbeck/gnp/ch14/feed v0.0.0-20261112144334-9c3d47188e57/go.mod h1:hhBF6plyfN7ZdkHe84VSBl2xaTdYiJPFQyGr4zk0MXU=
 github.com/awoodbeck/gnp/ch14/feed v0.0.0-20261208212820-43340dc368ca h1:ZtcSAs6tSB2hGg3q0I0hZr4UcaukcVMjZhIJQJLvCuQ=
 github.com/awoodbeck/gnp/ch14/feed v0.0.0-20261208212820-43340dc368ca/go.mod h1:hhBF6plyfN7ZdkHe84VSBl2xaTdYiJPFQyGr4zk0MXU=
+github.com/awoodbeck/gnp/ch14/feed v0.0.0-20261209035734-f86b6d86a3d2 h1:DFlbPb18cxu3EacntKNm5hyqN7Op0DkXM2K6Yk9v3yI=
+github.com/awoodbeck/gnp/ch14/feed v0.0.0-20261209035734-f86b6d86a3d2/go.mod h1:hhBF6plyfN7ZdkHe84VSBl2xaTdYiJPFQyGr4zk0MXU=
 github.com/aws/aws-lambda-go v1.54.0 h1:EGYpdyRGF88xszqlGcBewz811mJeRS+maNlLZXFheII=
 github.com/aws/aws-lambda-go v1.54.0/go.mod h1:dpMpZgvWx5vuQJfBt0zqBha60q7Dd7RfgJv23DymV8A=
 github.com/aws/aws-lambda-go v1.55.1 h1:We2cCp4BwqqH/JW+bEEo1FhgG71rslvjfi4y7KmlrR0=
@@ -633,6 +635,8 @@ google.golang.org/grpc v1.83.2 h1:EManeRomTObA0BU7I8vXgg/78uE5MJ9M8B39EX2WscU=
 google.golang.org/grpc v1.83.2/go.mod h1:YPI1hK3kDked6iHvgX3tR0y+nX/qpMFKhPgFsokw1S8=
 google.golang.org/grpc v1.85.0 h1:BPBCfuVRQ1qvBhKDOq9uvQllMvO59rKsYhXpp7Dd8vw=
 google.golang.org/grpc v1.85.0/go.mod h1:0rQrOD58yjal/0EaVbGBANindixsCZNQPDV3VKtaKuQ=
+google.golang.org/grpc v1.85.1 h1:Kr3YAQWURn2+s1MQ1P2VEfbUAID2sTnOByfgsilL1zg=
+google.golang.org/grpc v1.85.1/go.mod h1:0rQrOD58yjal/0EaVbGBANindixsCZNQPDV3VKtaKuQ=
 google.golang.org/grpc/cmd/protoc-gen-go-grpc v1.6.2 h1:rgSNvqscFZ1JgV/4wH5GOsZFSFkR2Eua9As3KIr2LlM=
 google.golang.org/grpc/cmd/protoc-gen-go-grpc v1.6.2/go.mod h1:iMEtFwDlAhjDU9L5mY6U1XLwlIId/G3h+QcBHDIvrJ8=
 google.golang.org/protobuf v1.36.12 h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=
